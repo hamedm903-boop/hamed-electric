@@ -1,7 +1,19 @@
-HAMED ELECTRIC — Fresh Professional Redesign
-Upload the extracted folder contents to the existing Netlify site.
-Keep index.html, styles.css, app.js, articles/, sitemap.xml and robots.txt together.
-This redesign preserves the bilingual article library and calculators.
-Hero/category photography is loaded from Unsplash URLs and requires internet access.
-Video Academy and Smart Design Studio are placeholders until real videos/API integration are supplied.
-Contact details are retained from the previous site.
+HAMED ELECTRIC — نسخه آزمایشی سایت
+
+محتویات:
+- index.html: صفحه اصلی
+- article-ais-gis.html: مقاله نمونه درباره پست‌های AIS و GIS
+- assets/styles.css: استایل واکنش‌گرا با هویت سرمه‌ای و طلایی
+- assets/app.js: منوی موبایل، محاسبه‌گر آموزشی و سال پابرگ
+
+روش اجرا در اندروید:
+۱) فایل ZIP را در Spck Editor از مسیر Projects > + > Import ZIP وارد کنید.
+۲) مطمئن شوید index.html و article-ais-gis.html کنار پوشه assets قرار دارند.
+۳) فایل index.html را باز کنید و Preview را بزنید.
+۴) برای دیدن مقاله روی کارت «پست‌های برق» یا لینک مقاله در صفحه اصلی بزنید.
+
+نکات:
+- برای نمایش عکس‌ها و فونت، اتصال اینترنت لازم است؛ تصاویر از Unsplash و فونت از Google Fonts بارگذاری می‌شوند.
+- نشان HE فعلاً لوگوتایپ موقت است. برای قراردادن لوگوی اصلی، فایل لوگو باید به پروژه اضافه شود.
+- این نسخه نمونه تستی است؛ بخش‌هایی از مقالات دیگر هنوز در حال تدوین هستند.
+- محاسبه‌گر صرفاً آموزشی است و جایگزین محاسبات و تأیید مهندس مسئول نیست.
