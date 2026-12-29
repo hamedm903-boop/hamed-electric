@@ -14,3 +14,66 @@ footer{background:#0b1424;color:#aeb8c7;padding:22px 0}.footer-inner{justify-con
 @media(max-width:700px){.container{width:min(100% - 30px,560px)}.site-header,.nav-wrap{min-height:68px}.brand-mark{width:40px;height:40px;flex-basis:40px}.brand-copy b{font-size:11px}.brand-copy small{font-size:8px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:68px;right:0;left:0;background:#0c1628;padding:12px 18px 18px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #d8ad5840;box-shadow:0 12px 20px #0003}.main-nav.open{display:flex}.main-nav a{padding:11px 5px;border-bottom:1px solid #ffffff12;font-size:13px}.main-nav .nav-cta{margin-top:8px;text-align:center;border:1px solid var(--gold)}.hero{min-height:unset;display:block;padding:50px 0 34px}.hero-content{width:auto;margin:0;padding:0;max-width:none}.hero h1{font-size:clamp(34px,9vw,48px)}.hero-content>p{font-size:13px}.hero-visual{position:relative;left:auto;top:auto;width:100%;height:190px;margin-top:30px;border-radius:5px}.hero-visual:after{background:linear-gradient(0deg,#101a2d66,transparent)}.visual-tag{bottom:16px;left:16px}.hero-stats{margin-top:28px;gap:18px}.hero-stats b{font-size:16px}.trust-inner{gap:10px 15px;font-size:10px}.section{padding:58px 0}.section-head{align-items:start;margin-bottom:24px}.section-index{font-size:9px}.section-head h2,.tools-layout h2,.about-inner h2,.contact-layout h2{font-size:25px}.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.topic-card{padding:17px;min-height:205px}.topic-card h3{font-size:14px}.topic-card p{font-size:10px}.article-grid{grid-template-columns:1fr}.article-card.featured{grid-column:auto}.article-image,.placeholder-1,.placeholder-2{height:180px}.tools-layout{grid-template-columns:1fr;gap:22px}.calculator{padding:20px}.about-inner{grid-template-columns:1fr;gap:12px}.contact-layout{align-items:stretch;flex-direction:column}.contact-details a{flex:1 1 100%}.footer-inner{align-items:flex-start;flex-direction:column}.article-page{padding-top:22px}.article-columns{grid-template-columns:1fr;gap:20px}.toc{position:static;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.toc b{grid-column:1/-1}.prose{font-size:13px}.prose table{min-width:500px}}
 @media(max-width:380px){.topic-grid{grid-template-columns:1fr}.hero-actions .btn{width:100%}.hero-stats{gap:12px}.hero-stats div{padding-right:10px}.toc{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* Mobile typography and collision fixes — HAMED ELECTRIC */
+html { scroll-padding-top: 82px; }
+.site-header { isolation: isolate; }
+.brand-copy { min-width: 0; }
+.brand-copy b, .brand-copy small { overflow-wrap: anywhere; }
+.hero { isolation: isolate; }
+.hero-content { min-width: 0; }
+.hero h1, .hero-content > p { overflow-wrap: break-word; }
+.hero-visual { isolation: isolate; }
+.visual-tag {
+  max-width: min(78%, 300px);
+  background: rgba(12, 22, 40, .94);
+  border: 1px solid rgba(216,173,88,.55);
+  border-right: 3px solid var(--gold);
+  padding: 10px 13px;
+  gap: 3px;
+}
+.visual-tag span, .visual-tag b {
+  display: block;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+@media (max-width:700px) {
+  .hero { padding-top: 34px; }
+  .hero-content { position: relative; z-index: 3; }
+  .hero h1 {
+    font-size: clamp(31px, 8.5vw, 43px);
+    line-height: 1.45;
+    margin: 15px 0 12px;
+    overflow-wrap: normal;
+  }
+  .hero-content > p {
+    font-size: 14px;
+    line-height: 2.05;
+    margin-bottom: 0;
+  }
+  .hero-actions { margin-top: 22px; }
+  .hero-stats { align-items: flex-start; justify-content: space-between; gap: 10px; }
+  .hero-stats > div { min-width: 0; }
+  .hero-stats b { line-height: 1.5; }
+  .hero-stats span { line-height: 1.8; }
+  .hero-visual {
+    height: clamp(190px, 54vw, 260px);
+    margin-top: 24px;
+    overflow: hidden;
+  }
+  .visual-tag {
+    left: 10px;
+    bottom: 10px;
+    max-width: calc(100% - 20px);
+    padding: 8px 11px;
+  }
+  .visual-tag b { font-size: 13px; }
+  .visual-tag span { font-size: 9px; letter-spacing: 1px; }
+}
+@media (max-width:380px) {
+  .brand-copy b { font-size: 10px; letter-spacing: .5px; }
+  .brand-copy small { font-size: 7px; }
+  .hero-actions .btn { white-space: normal; text-align: center; }
+  .hero-stats { flex-wrap: wrap; }
+}
